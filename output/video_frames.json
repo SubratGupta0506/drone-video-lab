@@ -1,0 +1,106 @@
+[
+  {
+    "frame_id": 1,
+    "time": "00:01",
+    "location": "Main Gate",
+    "altitude_m": 25.0,
+    "position": {
+      "x": 10.0,
+      "y": 8.0
+    },
+    "description": "3 bedroom house for sale in kaloa, kaloa, kaloa, kaloa, kaloa, kenya",
+    "caption_raw": "3 bedroom house for sale in kaloa, kaloa, kaloa, kaloa, kaloa, kenya",
+    "source": "gate02.mp4 at 0.0s"
+  },
+  {
+    "frame_id": 2,
+    "time": "00:02",
+    "location": "Main Gate",
+    "altitude_m": 25.0,
+    "position": {
+      "x": 10.5,
+      "y": 8.3
+    },
+    "description": "4 bedroom house for sale in kaloa, kaloa, kaloa, kaloa, kaloa, kalo",
+    "caption_raw": "4 bedroom house for sale in kaloa, kaloa, kaloa, kaloa, kaloa, kalo",
+    "source": "gate02.mp4 at 2.0s"
+  },
+  {
+    "frame_id": 3,
+    "time": "00:03",
+    "location": "Main Gate",
+    "altitude_m": 25.0,
+    "position": {
+      "x": 11.0,
+      "y": 8.6
+    },
+    "description": "A man is cleaning the outside of his house",
+    "caption_raw": "a man is cleaning the outside of his house",
+    "source": "gate02.mp4 at 4.0s"
+  },
+  {
+    "frame_id": 4,
+    "time": "00:04",
+    "location": "Main Gate",
+    "altitude_m": 25.0,
+    "position": {
+      "x": 11.5,
+      "y": 8.9
+    },
+    "description": "A man in a yellow vest is standing in the doorway of a house",
+    "caption_raw": "a man in a yellow vest is standing in the doorway of a house",
+    "source": "gate02.mp4 at 6.0s"
+  },
+  {
+    "frame_id": 5,
+    "time": "00:05",
+    "location": "Main Gate",
+    "altitude_m": 25.0,
+    "position": {
+      "x": 12.0,
+      "y": 9.2
+    },
+    "description": "4 bedroom house for sale in kaloa, kaloa, kaloa, kaloa, kaloa, kalo",
+    "caption_raw": "4 bedroom house for sale in kaloa, kaloa, kaloa, kaloa, kaloa, kalo",
+    "source": "gate02.mp4 at 8.0s"
+  },
+  {
+    "frame_id": 6,
+    "time": "00:06",
+    "location": "Main Gate",
+    "altitude_m": 25.0,
+    "position": {
+      "x": 12.5,
+      "y": 9.5
+    },
+    "description": "4 bedroom house for sale in kaloa, kaloa, kaloa, kaloa, kaloa, kenya",
+    "caption_raw": "4 bedroom house for sale in kaloa, kaloa, kaloa, kaloa, kaloa, kenya",
+    "source": "gate02.mp4 at 10.0s"
+  },
+  {
+    "frame_id": 7,
+    "time": "00:07",
+    "location": "Main Gate",
+    "altitude_m": 25.0,
+    "position": {
+      "x": 13.0,
+      "y": 9.8
+    },
+    "description": "4 bedroom house for sale in kaloa, kaloa, kaloa, kaloa, kaloa, kenya",
+    "caption_raw": "4 bedroom house for sale in kaloa, kaloa, kaloa, kaloa, kaloa, kenya",
+    "source": "gate02.mp4 at 12.0s"
+  },
+  {
+    "frame_id": 8,
+    "time": "00:08",
+    "location": "Main Gate",
+    "altitude_m": 25.0,
+    "position": {
+      "x": 13.5,
+      "y": 10.1
+    },
+    "description": "3 bedroom house for sale in kaloa, kaloa, kaloa, kaloa, kaloa, kenya",
+    "caption_raw": "3 bedroom house for sale in kaloa, kaloa, kaloa, kaloa, kaloa, kenya",
+    "source": "gate02.mp4 at 14.0s"
+  }
+]
